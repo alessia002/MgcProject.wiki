@@ -14,7 +14,7 @@
 | Guardia del Corpo | Protegge un giocatore | Riflessi: XP doppi se salva qualcuno |
 | Crocerossina | Visita un giocatore | Sesto Senso: 30% di fuga dal Lupo |
 | Medium | Vede i ruoli dei morti | Contatto: scopre i Lupi nascosti |
-| Villico | Solo voto diurno | Leader: voto doppio in caso di pareggio |
+| Contadino | Solo voto diurno | Leader: voto doppio in caso di pareggio |
 
 ## Interfaccia grafica
 - Schermata di setup per inserire i nomi dei giocatori
